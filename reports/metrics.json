@@ -1,0 +1,66 @@
+{
+  "srm": {
+    "n_gate_30": 44700,
+    "n_gate_40": 45489,
+    "expected_ratio": 0.5,
+    "actual_ratio_gate_40": 0.5044,
+    "chi2": 6.9024,
+    "p_value": 0.0086,
+    "srm_detected": true
+  },
+  "outlier_impact": {
+    "mean_with_outlier": 51.87,
+    "mean_without_outlier": 51.32,
+    "median_with_outlier": 16.0
+  },
+  "retention_1_test": {
+    "gate_30_rate": 0.4482,
+    "gate_40_rate": 0.4423,
+    "abs_diff_pp": 0.591,
+    "rel_diff_pct": -1.32,
+    "z_stat": 1.7841,
+    "p_value": 0.07441,
+    "significant_at_0.05": false
+  },
+  "retention_7_test": {
+    "gate_30_rate": 0.1902,
+    "gate_40_rate": 0.182,
+    "abs_diff_pp": 0.82,
+    "rel_diff_pct": -4.31,
+    "z_stat": 3.1644,
+    "p_value": 0.00155,
+    "significant_at_0.05": true
+  },
+  "retention_1_bootstrap": {
+    "bootstrap_mean_diff_pp": -0.59,
+    "ci_95_low_pp": -1.237,
+    "ci_95_high_pp": 0.059,
+    "ci_excludes_zero": false
+  },
+  "retention_7_bootstrap": {
+    "bootstrap_mean_diff_pp": -0.818,
+    "ci_95_low_pp": -1.329,
+    "ci_95_high_pp": -0.312,
+    "ci_excludes_zero": true
+  },
+  "segment_analysis_retention_7_pct": {
+    "gate_30": {
+      "0-10 (light)": 1.81,
+      "11-50 (casual)": 12.03,
+      "51-200 (regular)": 47.58,
+      "200+ (heavy)": 84.91
+    },
+    "gate_40": {
+      "0-10 (light)": 1.79,
+      "11-50 (casual)": 10.81,
+      "51-200 (regular)": 44.7,
+      "200+ (heavy)": 85.03
+    }
+  },
+  "peeking_simulation": {
+    "final_n": 90189,
+    "would_have_stopped_early_at_n": 11998,
+    "final_p_value_retention_1": 0.07440965529691912,
+    "note": "Simulates checking significance repeatedly as data accumulates, on retention_1 only"
+  }
+}
